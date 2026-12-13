@@ -1,11 +1,11 @@
-// Configuração do Firebase do Palavra Secreta
+// Configuração do Firebase do Palpite Certo
 const firebaseConfig = {
-  apiKey: "AIzaSyBV6AfgCTlRBdi65IJ5jSGtI2bW30JXWvo",
-  authDomain: "palavra-secreta-c1311.firebaseapp.com",
-  projectId: "palavra-secreta-c1311",
-  storageBucket: "palavra-secreta-c1311.firebasestorage.app",
-  messagingSenderId: "677241443920",
-  appId: "1:677241443920:web:ba3e32f03b298a050ea355"
+  apiKey: "AIzaSyCnl3edHkTuISm9j2mCADpyYKezXeAMkSw",
+  authDomain: "palpite-certo-c654c.firebaseapp.com",
+  projectId: "palpite-certo-c654c",
+  storageBucket: "palpite-certo-c654c.firebasestorage.app",
+  messagingSenderId: "867839858524",
+  appId: "1:867839858524:web:50fbddd62a34cb486c9399"
 };
 
 window.FIREBASE_CONFIG = firebaseConfig;
